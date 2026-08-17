@@ -10,6 +10,11 @@ namespace ConsoleUI
     {
         static void Main(string[] args)
         {
+            // In order to prevent infinite loop, i needs to start from 1 
+            for (int i = 1; i < 10; i*=5)
+            {
+                Console.WriteLine($"The value of i is {i}");
+            }
         }
     }
 }
